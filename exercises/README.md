@@ -32,8 +32,8 @@ Folders are named after the C++ standard. The table follows the stages of the pr
 
 | Stage | Exercise | Main topics |
 | --- | --- | --- |
-| 0. Foundations | [cpp11/01_move_semantics](cpp11/01_move_semantics) | RAII, copy and move operations, `noexcept` |
-| 1. Everyday C++11 | [cpp11/02_lambdas](cpp11/02_lambdas) | Captures, `mutable`, `std::function` |
+| 1. Everyday C++11 | [cpp11/01_move_semantics](cpp11/01_move_semantics) | RAII, copy and move operations, `noexcept` |
+| | [cpp11/02_lambdas](cpp11/02_lambdas) | Captures, `mutable`, `std::function` |
 |  | [cpp11/03_smart_pointers](cpp11/03_smart_pointers) | `std::shared_ptr`, `std::weak_ptr`, cycles |
 |  | [cpp14/02_make_unique](cpp14/02_make_unique) | `std::unique_ptr`, factories, transferring ownership |
 | 2. Generic code | [cpp14/01_generic_lambdas](cpp14/01_generic_lambdas) | `auto` parameters, init captures |
@@ -68,5 +68,5 @@ ctest --test-dir build-solutions -R '^solution'
 
 ## Assumptions in this first version
 
-- The exercises assume you can already program, but not that your experience is in C++. If it is, `cpp11/01_move_semantics` may be revision.
+- The exercises assume about two years of C++ in a mostly older style. The copy operations in `cpp11/01_move_semantics` may be revision; the move operations are the new part.
 - The choice of topics is a judgement, not full coverage. Modules, `std::format` and `std::print` are left out for now.
